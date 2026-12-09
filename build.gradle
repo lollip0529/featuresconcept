@@ -15,9 +15,11 @@ subprojects {
         modImplementation 'net.fabricmc:fabric-loader:0.18.4'
     }
 
-    sourceSets {
-        main {
-            java.srcDir rootProject.file('common/src/main/java')
+    if (project.name != 'bench') {
+        sourceSets {
+            main {
+                java.srcDir rootProject.file('common/src/main/java')
+            }
         }
     }
 

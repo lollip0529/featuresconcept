@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "featuresconcept-bench",
+  "version": "1.0.0",
+  "name": "featuresconcept bench",
+  "environment": "server",
+  "mixins": [
+    "bench.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.1"
+  }
+}
