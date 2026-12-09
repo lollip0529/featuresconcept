@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "featuresconcept-4x4",
+  "version": "1.0.0",
+  "name": "featuresconcept (4x4)",
+  "description": "Fixed 4x4 chunk decoration order for 1.16.1.",
+  "environment": "*",
+  "mixins": [
+    "featuresconcept.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.featuresconcept.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "common.ChunkRegionMixin",
+    "common.ChunkSerializerWgMixin",
+    "common.MineshaftCorridorMixin",
+    "common.StructureAccessorMixin",
+    "common.StructureStartMixin",
+    "common.WeightedListEntryAccessor",
+    "common.WeightedListMixin",
+    "wave2x2.ThreadedAnvilChunkStorageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

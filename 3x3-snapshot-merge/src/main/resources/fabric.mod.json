@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "featuresconcept-snapshot-merge",
+  "version": "1.0.0",
+  "name": "featuresconcept (3x3-snapshot-merge)",
+  "description": "Isolated 3x3 chunk decoration and deterministic pre-light merge for 1.16.1.",
+  "environment": "*",
+  "mixins": [
+    "featuresconcept.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.1"
+  }
+}

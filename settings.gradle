@@ -1,0 +1,9 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'featuresconcept'
+include '2x2', '3x3', '4x4', '3x3-snapshot-merge'
